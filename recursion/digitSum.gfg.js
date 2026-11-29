@@ -15,6 +15,8 @@ class Solution {
          return d + ans;
      }
       return check(n);
+
+      
     }
 }
 
