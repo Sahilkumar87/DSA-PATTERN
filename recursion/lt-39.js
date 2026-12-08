@@ -20,7 +20,7 @@ var combinationSum = function(candidates, target) {
             sum = sum - a[idx];
         }
 
-// steak maintain
+// steak maintai
 
 
         return;
