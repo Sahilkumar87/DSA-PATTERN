@@ -34,5 +34,7 @@ var zigzagLevelOrder = function(root) {
         res.push(lvl);
         lr = !lr;
     }
+
+    
     return res;
 };
