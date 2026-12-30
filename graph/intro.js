@@ -1,6 +1,6 @@
-const n = 5;
+const v = 5;
 const edges = [[0, 1], [0, 2], [1, 3]];
-const adj = Array.from({ length: n}, () => []);
+const adj = Array.from({ length: v}, () => []);
 
 for(const [u, v] of edges){
     adj[u].push(v);
